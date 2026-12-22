@@ -1,0 +1,20 @@
+{
+  "action": "parcel_atlas",
+  "source": "D:/example/farm.gpkg",
+  "layer": "planting_units",
+  "parent_layer": "farm_plots",
+  "group_field": "team_no",
+  "group_name_field": "team_name",
+  "groups": ["4"],
+  "id_field": "platform_id",
+  "label_field": "label_txt",
+  "parent_field": "plot_id",
+  "season_field": "season",
+  "season": "2026",
+  "area_field": "src_mu",
+  "title": "示例农场",
+  "background": "esri",
+  "format": "jpg",
+  "styles": {"4":{"sheet_no":4,"display":"第四连","unit":1.73,"font_px":30,"columns":4}},
+  "output_dir": "D:/example/fourth_company_01"
+}

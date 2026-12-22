@@ -1,0 +1,12 @@
+{
+  "action": "parcel_atlas",
+  "source": "D:/example/fields.gpkg",
+  "layer": "fields",
+  "group_field": "division",
+  "id_field": "uid",
+  "label_field": "name",
+  "title": "田块编号图",
+  "background": "plain",
+  "format": "png",
+  "output_dir": "D:/example/result_01"
+}

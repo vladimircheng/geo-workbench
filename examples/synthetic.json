@@ -1,0 +1,19 @@
+{
+  "source": "D:/example/synthetic.gpkg",
+  "action": "parcel_atlas",
+  "layer": "units",
+  "parent_layer": "plots",
+  "group_field": "groupid",
+  "group_name_field": "grouptext",
+  "label_field": "caption",
+  "id_field": "keytxt",
+  "parent_field": "parentkey",
+  "season_field": "year",
+  "season": "2026",
+  "area_field": "mu",
+  "unit": 1.2,
+  "title": "离线验收样例",
+  "background": "plain",
+  "format": "jpg",
+  "output_dir": "D:/example/result"
+}
